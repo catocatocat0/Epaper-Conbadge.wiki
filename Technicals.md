@@ -1,1 +1,1 @@
-Technicals
+Technical
